@@ -8,11 +8,11 @@ A Python-based inventory optimization and Monte Carlo simulation project analyzi
 * **Validated Across Margin Scenarios:** Maintained 76.2%–88.9% cost reductions across 15%–45% stockout penalty sensitivity tests.
 
 ## Repository Structure
-* `notebooks/01_data_exploration.ipynb` — Data cleaning, timestamp lead-time engineering, and baseline metrics[cite: 14].
-* `notebooks/02_abc_xyz_segmentation.ipynb` — Zero-inflated daily demand calendar construction and ABC-XYZ matrix[cite: 14].
-* `notebooks/03_inventory_optimization.ipynb` — Stochastic Safety Stock, EOQ, and Reorder Point (ROP) modeling[cite: 14].
+* `notebooks/01_data_exploration.ipynb` — Data cleaning, timestamp lead-time engineering, and baseline metrics.
+* `notebooks/02_abc_xyz_segmentation.ipynb` — Zero-inflated daily demand calendar construction and ABC-XYZ matrix.
+* `notebooks/03_inventory_optimization.ipynb` — Stochastic Safety Stock, EOQ, and Reorder Point (ROP) modeling.
 * `notebooks/04_monte_carlo_simulation.ipynb` — 200-run (73,000-day) warehouse simulation and sensitivity analysis.
 * `images/` — Exported ABC-XYZ heatmap and cost comparison charts.
 
 ## Tools Used
-`Python` • `Pandas` • `NumPy` • `SciPy` • `Matplotlib` • `Seaborn` • `Jupyter Notebook`[cite: 14]
+`Python` • `Pandas` • `NumPy` • `SciPy` • `Matplotlib` • `Seaborn` • `Jupyter Notebook`
