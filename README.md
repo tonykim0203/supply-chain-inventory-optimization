@@ -1,6 +1,6 @@
 # Supply Chain Inventory & Safety Stock Optimization
 
-A Python-based inventory optimization and Monte Carlo simulation project analyzing **180,519 historical retail orders** across **118 SKUs** to reduce stockouts and working capital waste[cite: 14].
+A Python-based inventory optimization and Monte Carlo simulation project analyzing **180,519 historical retail orders** across **118 SKUs** to reduce stockouts and working capital waste.
 
 ## Key Results
 * **85.3% Cost Reduction ($1,180,458/year saved):** Lowered simulated annual inventory costs from $1,384,133 to $203,675.
